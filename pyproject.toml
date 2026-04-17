@@ -10,7 +10,7 @@ dependencies = [
     "python-dotenv==1.2.2",
     "requests==2.32.5",
     "langchain==0.2.17",
-    "langchain-openai==0.1.25",
+    "langchain-openai==1.1.14",
     "duckduckgo-search==8.1.1",
     "APScheduler==3.11.2",
     "PyJWT==2.11.0",
