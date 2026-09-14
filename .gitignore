@@ -2,6 +2,9 @@
 .env
 .env.*
 
+# Local-only MARS / Managed Agents notes
+install.md
+
 # Python
 __pycache__/
 *.py[cod]

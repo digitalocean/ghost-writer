@@ -1,0 +1,21 @@
+name: ghost-writer-publish
+agent: langgraph
+template: langgraph
+size: mv-2vcpu-4gb
+persistent_workspace: true
+env:
+  FRAMEWORK_REPO: "https://github.com/digitalocean/ghost-writer.git"
+  FRAMEWORK_REPO_SHA: "<exact-commit-sha>"
+  BLOG_URL: ${BLOG_URL}
+  BLOG_TYPE: ${BLOG_TYPE}
+  BLOG_TOPIC: ${BLOG_TOPIC}
+  GRADIENT_MODEL: ${GRADIENT_MODEL}
+secrets:
+  GRADIENT_MODEL_ACCESS_KEY: ${GRADIENT_MODEL_ACCESS_KEY}
+  BLOG_API_KEY: ${BLOG_API_KEY}
+permissions:
+  default: allow
+  rules:
+    - tool: bash
+      match: { command: "rm -rf *" }
+      action: deny

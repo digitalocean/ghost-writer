@@ -15,6 +15,8 @@ def _clean_env(monkeypatch):
         "BLOG_TYPE", "BLOG_URL", "BLOG_API_KEY",
         "GRADIENT_MODEL_ACCESS_KEY", "GRADIENT_MODEL",
         "BLOG_TOPIC", "ENABLE_CHAT", "BLOGS_PER_DAY",
+        "HARNESS_INFERENCE_API_KEY", "HARNESS_INFERENCE_MODEL",
+        "GW_RUN_MODE",
     ):
         monkeypatch.delenv(var, raising=False)
 
