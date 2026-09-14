@@ -4,4 +4,4 @@ pytest-cov==7.0.0
 responses==0.26.0
 httpx==0.28.1
 textual==8.0.1
-langgraph==0.2.76
+langgraph>=1.0.10

@@ -10,9 +10,9 @@ from typing import Dict, Any, List, Tuple
 
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
-from langchain.agents import AgentExecutor, create_tool_calling_agent
+from langchain_core.callbacks import BaseCallbackHandler
 from langchain_core.messages import HumanMessage, AIMessage
-from langchain.callbacks.base import BaseCallbackHandler
+from langchain_classic.agents import AgentExecutor, create_tool_calling_agent
 
 from tools import search_web, publish_to_blog, set_draft_content, clean_article_body
 from blog_clients import get_blog_client, GhostClient
